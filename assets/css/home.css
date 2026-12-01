@@ -268,6 +268,62 @@
   text-decoration: none;
 }
 
+.homepage .earlier-publications {
+  margin: 0 0 40px;
+}
+
+.homepage .earlier-publications > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 18px;
+  border: 1px solid var(--homepage-border);
+  border-radius: 6px;
+  background: #f3f4f6;
+  color: var(--homepage-primary);
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  list-style: none;
+}
+
+.homepage .earlier-publications > summary::-webkit-details-marker {
+  display: none;
+}
+
+.homepage .earlier-publications > summary::after {
+  content: "+";
+  font-size: 22px;
+  line-height: 1;
+}
+
+.homepage .earlier-publications[open] > summary::after {
+  content: "−";
+}
+
+.homepage .earlier-publications > summary:hover {
+  background: #e9edf2;
+}
+
+.homepage .earlier-publications > summary:focus-visible {
+  outline: 2px solid var(--homepage-primary);
+  outline-offset: 3px;
+}
+
+.homepage .earlier-publications .hide-earlier,
+.homepage .earlier-publications[open] .show-earlier {
+  display: none;
+}
+
+.homepage .earlier-publications[open] .hide-earlier {
+  display: inline;
+}
+
+.homepage .earlier-publications-list {
+  padding-top: 30px;
+}
+
 .homepage .award ul {
   margin: 0 0 24px;
   padding-left: 21px;
